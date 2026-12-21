@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Tujyane Ride logo mark">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFFFF"/>
+  </linearGradient></defs>
+  <!-- broken ring, echoing original TJY monogram -->
+  <path d="M196 62 A92 92 0 1 0 196 178" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+  <path d="M208 92 A92 92 0 0 1 204 158" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <!-- T -->
+  <path d="M62 78 H142 L134 98 H112 V168 Q112 188 88 190 L66 192 Q84 176 86 158 V98 H70 Z" fill="#FFFFFF"/>
+  <!-- Y -->
+  <path d="M128 78 L156 116 L184 78 H206 L168 132 V176 Q168 196 146 198 L128 200 Q142 184 142 164 V132 L108 78 Z" fill="#FFFFFF"/>
+  <!-- road -->
+  <path d="M96 214 Q128 196 138 172" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-dasharray="14 10"/>
+</svg>

@@ -1,240 +1,414 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tujyane Ride — Share the ride, split the cost | Carpooling in Rwanda</title>
-<meta name="description" content="Tujyane Ride is Rwanda's carpooling platform: drivers already going your way pick you up along their route. Share the ride, split the cost. Pilot Kigali + Musanze, launching April 2027. Join the waitlist or apply to drive.">
-<link rel="canonical" href="https://tujyaneride.rw/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Tujyane Ride — Let's go together">
-<meta property="og:description" content="Carpooling for Rwanda. A driver already going your way picks you up — share the ride, split the cost. Pilot Kigali + Musanze, launching April 2027.">
-<meta property="og:url" content="https://tujyaneride.rw/">
-<meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Kigali_skyline.jpg?width=1200">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Tujyane Ride is carpooling for Rwanda. Someone is already going your way — share the ride, split the cost. Pilot Kigali + Musanze, launching April 2027.">
 <link rel="icon" href="assets/logo.jpeg" type="image/jpeg">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Tujyane Ride Ltd","url":"https://tujyaneride.rw/","email":"tujyaneride@gmail.com","telephone":"+250785033066","foundingDate":"2026-05-17","address":{"@type":"PostalAddress","addressLocality":"Kigali","addressCountry":"RW"}}
-</script>
-<style>
-:root{--green:#0a7c42;--green2:#0e9f57;--ink:#0c1a12;--muted:#5a6b60;--bg:#f7faf8;--card:#fff;--line:#e2ece5;--radius:20px}
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
-body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:10;background:rgba(247,250,248,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-weight:800;font-size:1.25rem;letter-spacing:-.02em}.logo span{color:var(--green)}
-.links{display:flex;gap:26px;font-size:.95rem;color:var(--muted);font-weight:550}
-.links a:hover{color:var(--ink)}
-.btn{display:inline-block;background:var(--green);color:#fff;font-weight:700;padding:13px 24px;border-radius:999px;border:0;cursor:pointer;font-size:1rem;transition:transform .15s,background .15s}
-.btn:hover{background:var(--green2);transform:translateY(-1px)}
-.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
-.btn.small{padding:9px 18px;font-size:.92rem}
-.hero{padding:72px 0 40px;text-align:center}
-.pill{display:inline-block;background:#e5f4ec;color:var(--green);font-weight:700;font-size:.82rem;padding:6px 14px;border-radius:999px;letter-spacing:.02em}
-h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.05;letter-spacing:-.03em;margin:20px auto 16px;max-width:820px}
-h1 em{font-style:normal;color:var(--green)}
-.sub{font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--muted);max-width:680px;margin:0 auto 30px}
-.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.heroimg{margin:48px auto 0;max-width:1000px;border-radius:28px;overflow:hidden;box-shadow:0 24px 60px rgba(10,60,35,.18)}
-.heroimg img{width:100%;display:block;aspect-ratio:21/9;object-fit:cover}
-.credit{font-size:.72rem;color:#93a69a;text-align:right;padding:6px 4px}
-.trust{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:28px}
-.trust div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 22px;text-align:center;min-width:170px}
-.trust b{display:block;font-size:1.05rem}.trust span{color:var(--muted);font-size:.85rem}
-section{padding:72px 0}
-.kicker{color:var(--green);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;text-align:center}
-h2{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.025em;text-align:center;margin:10px auto 14px;max-width:720px;line-height:1.15}
-.lead{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 44px;font-size:1.08rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
-.card .n{width:38px;height:38px;border-radius:50%;background:#e5f4ec;color:var(--green);font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
-.card h3{font-size:1.12rem;margin-bottom:8px;letter-spacing:-.01em}
-.card p{color:var(--muted);font-size:.97rem}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.panel{border-radius:26px;padding:40px}
-.panel.rider{background:var(--ink);color:#fff}
-.panel.driver{background:#e9f6ef;border:1px solid var(--line)}
-.panel h3{font-size:1.7rem;letter-spacing:-.02em;margin-bottom:12px}
-.panel p{opacity:.82;margin-bottom:20px}
-.panel ul{list-style:none;padding:0;margin-bottom:28px}
-.panel li{padding:7px 0 7px 30px;position:relative}
-.panel li::before{content:"✓";position:absolute;left:0;color:var(--green2);font-weight:800}
-.example{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;text-align:center}
-.example .fare{font-size:2rem;font-weight:800;letter-spacing:-.02em}
-.example p{color:var(--muted)}
-.faq{max-width:760px;margin:0 auto}
-details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-bottom:12px}
-summary{font-weight:700;cursor:pointer}
-details p{color:var(--muted);margin-top:10px}
-.forms{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:900px;margin:0 auto}
-form{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:32px}
-form h3{font-size:1.35rem;margin-bottom:6px}form p{color:var(--muted);font-size:.95rem;margin-bottom:20px}
-label{display:block;font-weight:600;font-size:.9rem;margin:14px 0 6px}
-input,select{width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:13px;font-size:1rem;font-family:inherit;background:#fff}
-input:focus,select:focus{outline:2px solid var(--green2);border-color:transparent}
-form .btn{width:100%;margin-top:22px}
-footer{background:var(--ink);color:#cfe0d5;padding:56px 0 36px;margin-top:40px}
-footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
-footer b{color:#fff;display:block;margin-bottom:12px}
-footer a{display:block;padding:4px 0;opacity:.85}footer a:hover{opacity:1}
-.copy{border-top:1px solid #22392b;margin-top:40px;padding-top:20px;font-size:.85rem;opacity:.75;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-@media(max-width:820px){.links{display:none}.split,.forms{grid-template-columns:1fr}footer .cols{grid-template-columns:1fr 1fr}.panel{padding:30px 24px}section{padding:52px 0}.hero{padding-top:48px}}
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Tujyane Ride — Let's Go Together">
+<meta property="og:description" content="Carpooling for Rwanda. Share the ride, split the cost. Pilot Kigali + Musanze, launching April 2027.">
+<meta property="og:image" content="assets/logo.jpeg">
+<meta property="og:type" content="website">
 </head>
 <body>
-<header><div class="wrap"><nav>
-<a class="logo" href="#" style="display:flex;align-items:center;gap:10px"><img src="assets/logo.jpeg" alt="Tujyane Ride logo" style="width:38px;height:38px;border-radius:10px;object-fit:cover">Tujyane<span> Ride</span></a>
-<div class="links"><a href="#how">How it works</a><a href="#riders">Riders</a><a href="#drivers">Drivers</a><a href="#faq">FAQ</a></div>
-<a class="btn small" href="#join">Join the waitlist</a>
-</nav></div></header>
 
-<main>
-<div class="wrap hero">
-<span class="pill">🇷🇼 Made in Rwanda · Pilot Kigali + Musanze · Launching April 2027</span>
-<h1>Someone is already going your way. <em>Share the ride, split the cost.</em></h1>
-<p class="sub">Tujyane Ride is carpooling for Rwanda — not another taxi. A driver already travelling your route picks you up along the way. You pay less than a taxi. They earn from a trip they were making anyway. Tujyane — let's go together.</p>
-<div class="cta"><a class="btn" href="#join">Get notified at launch</a><a class="btn ghost" href="#drivers">Drive &amp; earn</a></div>
-<div class="heroimg"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kigali_skyline.jpg?width=1600" alt="Kigali skyline, Rwanda" loading="eager"></div>
-<p class="credit">Kigali skyline · Photo: Honeybarger, CC BY-SA 4.0, via Wikimedia Commons</p>
-<div class="trust">
-<div><b>RDB registered</b><span>Tujyane Ride Ltd · 17 May 2026</span></div>
-<div><b>Kigali + Musanze</b><span>Pilot cities, then nationwide</span></div>
-<div><b>Any car</b><span>Drivers welcome — not EV-only</span></div>
-<div><b>10% commission</b><span>Transparent, shown per trip</span></div>
-</div>
-</div>
+<header class="site">
+  <nav class="nav wrap">
+    <a href="#top" class="brand">
+      <img src="assets/logo.jpeg" alt="Tujyane Ride logo">
+      Tujyane Ride
+    </a>
+    <ul class="nav-links">
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#ride">Ride with us</a></li>
+      <li><a href="#drive">Drive with us</a></li>
+      <li><a href="#cities">Cities</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="#drive" class="btn btn-ghost">Become a driver</a>
+      <a href="#ride" class="btn btn-primary">Join the waitlist</a>
+    </div>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  </nav>
+  <div class="mobile-menu">
+    <a href="#how">How it works</a>
+    <a href="#ride">Ride with us</a>
+    <a href="#drive">Drive with us</a>
+    <a href="#cities">Cities</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+    <a href="#ride" class="btn btn-primary">Join the waitlist</a>
+  </div>
+</header>
 
-<section id="how"><div class="wrap">
-<p class="kicker">How it works</p>
-<h2>From tap to destination, together.</h2>
-<p class="lead">Drivers publish trips they're already making. Riders book a seat along the route. Simple, fair, and built for Rwandan roads.</p>
-<div class="grid">
-<div class="card"><div class="n">1</div><h3>Find a trip going your way</h3><p>See drivers travelling your route, your upfront fare, and exactly where you'll be picked up — before you confirm.</p></div>
-<div class="card"><div class="n">2</div><h3>Know your driver &amp; car</h3><p>Driver photo, car photos, model, colour and plate — so you recognise your ride the moment it arrives. A pickup code confirms you're in the right car.</p></div>
-<div class="card"><div class="n">3</div><h3>Pay in the app, ride tracked</h3><p>Pay by Mobile Money in the app — no cash, no haggling. Follow your trip live and share it with family.</p></div>
-<div class="card"><div class="n">4</div><h3>Arrive, rate, repeat</h3><p>Two-way ratings keep the community trusted. If a paid trip is cancelled, you are refunded 100%.</p></div>
-</div>
-</div></section>
+<main id="top">
 
-<section style="padding-top:0"><div class="wrap"><div class="split">
-<div class="panel rider" id="riders">
-<h3>For riders: taxi comfort, shared cost.</h3>
-<p>Why pay for a whole car when you're going the same way as the driver? Share the ride and split the cost.</p>
-<ul>
-<li>Upfront fare — see it before you book</li>
-<li>Live tracking + trip sharing with family</li>
-<li>Driver &amp; car photos, plate, pickup code</li>
-<li>Pay by Mobile Money in the app</li>
-<li>100% refund if a paid trip is cancelled</li>
-<li>Support in Kinyarwanda, French &amp; English</li>
-</ul>
-<a class="btn" href="#join">Join the rider waitlist</a>
-</div>
-<div class="panel driver" id="drivers">
-<h3>For drivers: earn on trips you already make.</h3>
-<p>Driving to work, to Musanze, across Kigali? Fill your empty seats and turn fuel cost into income.</p>
-<ul>
-<li>Any car welcome — petrol, hybrid or electric</li>
-<li>Your route, your schedule, your seats</li>
-<li>Transparent 10% commission, shown per trip</li>
-<li>Payouts every two weeks or monthly, to Mobile Money</li>
-<li>Navigation with pickups in the right order</li>
-<li>See rider photos before you approve</li>
-</ul>
-<a class="btn" href="#join">Apply to drive</a>
-</div>
-</div></div></section>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Made in Rwanda · Built for Rwanda</span>
+        <h1>Someone is already<br>going your way.</h1>
+        <p class="lead">Share the ride, split the cost. Tujyane Ride is carpooling for Rwanda — not another taxi. A driver already travelling your route picks you up along the way. You pay less than a taxi. They earn from a trip they were making anyway. Tujyane — let's go together.</p>
+        <div class="hero-actions">
+          <a href="#ride" class="btn btn-primary">Join the waitlist</a>
+          <a href="#drive" class="btn btn-ghost">Earn as a driver</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <b>RDB</b>
+            <span>Registered company</span>
+          </div>
+          <div class="stat">
+            <b>2026</b>
+            <span>Founded in Rwanda</span>
+          </div>
+          <div class="stat">
+            <b>Apr 2027</b>
+            <span>Pilot launch</span>
+          </div>
+        </div>
+      </div>
 
-<section style="padding-top:0"><div class="wrap">
-<p class="kicker">Fair by design</p>
-<h2>One trip. Everyone wins.</h2>
-<p class="lead">A shared seat costs the rider less than hiring a whole taxi — and the driver earns from a journey that was happening anyway.</p>
-<div class="grid">
-<div class="example"><p>Example shared fare</p><div class="fare">RWF 5,000</div><p>shown upfront, paid in app</p></div>
-<div class="example"><p>Platform commission</p><div class="fare">10%</div><p>transparent on every trip</p></div>
-<div class="example"><p>Cancelled paid trip</p><div class="fare">100%</div><p>refunded to the rider</p></div>
-</div>
-</div></section>
+      <div class="hero-visual reveal">
+        <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a road winding toward a car">
+          <defs>
+            <linearGradient id="roadGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#FF7A1A"/>
+              <stop offset="100%" stop-color="#E8480C"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="500" fill="#F4F0E8"/>
+          <!-- distant circle motif echoing logo ring -->
+          <circle cx="200" cy="200" r="150" fill="none" stroke="#E7DFD1" stroke-width="2"/>
+          <!-- road -->
+          <path d="M 60 480 C 140 380, 120 300, 200 260 C 280 220, 260 140, 200 40"
+                fill="none" stroke="url(#roadGrad)" stroke-width="34" stroke-linecap="round"/>
+          <path class="road-dash" d="M 60 480 C 140 380, 120 300, 200 260 C 280 220, 260 140, 200 40"
+                fill="none" stroke="#FDFBF7" stroke-width="4" stroke-linecap="round"/>
+          <!-- car -->
+          <g class="car-move" transform="translate(160,150) scale(1.05)">
+            <rect x="0" y="30" width="80" height="34" rx="10" fill="#1A1712"/>
+            <path d="M12 30 L24 8 H56 L68 30 Z" fill="#1A1712"/>
+            <rect x="26" y="12" width="28" height="16" rx="3" fill="#F4F0E8"/>
+            <circle cx="18" cy="64" r="10" fill="#1A1712"/>
+            <circle cx="62" cy="64" r="10" fill="#1A1712"/>
+            <circle cx="18" cy="64" r="4" fill="#F4F0E8"/>
+            <circle cx="62" cy="64" r="4" fill="#F4F0E8"/>
+            <rect x="4" y="38" width="10" height="6" rx="2" fill="#FF7A1A"/>
+            <rect x="66" y="38" width="10" height="6" rx="2" fill="#FF7A1A"/>
+          </g>
+          <!-- pin at destination -->
+          <g transform="translate(186,10)">
+            <path d="M14 0C6 0 0 6 0 14c0 10 14 26 14 26s14-16 14-26C28 6 22 0 14 0z" fill="#E8480C"/>
+            <circle cx="14" cy="14" r="6" fill="#FDFBF7"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
 
-<section style="padding-top:0"><div class="wrap">
-<p class="kicker">Trust &amp; safety</p>
-<h2>Registered in Rwanda. Built for Rwanda.</h2>
-<p class="lead">Tujyane Ride Ltd is registered with the Rwanda Development Board (17 May 2026) and headquartered in Kigali. Verified drivers, tracked trips, and a local support team — customer support, finance and operations — behind every ride.</p>
-<div class="grid">
-<div class="card"><h3>Verified drivers</h3><p>Identity and vehicle checks, photos and plates on every trip, two-way ratings.</p></div>
-<div class="card"><h3>Tracked &amp; shareable</h3><p>Live trip tracking from pickup to drop-off, shareable with people you trust.</p></div>
-<div class="card"><h3>Local support</h3><p>A Rwanda-based team in Kinyarwanda, French and English — real people, not a call centre abroad.</p></div>
-</div>
-</div></section>
+  <!-- MARQUEE -->
+  <div class="strip">
+    <div class="strip-track" aria-hidden="true">
+      <span>Kigali <span class="dot">●</span></span>
+      <span>Musanze <span class="dot">●</span></span>
+      <span>Share the ride <span class="dot">●</span></span>
+      <span>Split the cost <span class="dot">●</span></span>
+      <span>Let's Go Together <span class="dot">●</span></span>
+      <span>Kigali <span class="dot">●</span></span>
+      <span>Musanze <span class="dot">●</span></span>
+      <span>Share the ride <span class="dot">●</span></span>
+      <span>Split the cost <span class="dot">●</span></span>
+      <span>Let's Go Together <span class="dot">●</span></span>
+    </div>
+  </div>
 
-<section id="faq" style="padding-top:0"><div class="wrap">
-<p class="kicker">Questions</p><h2>Good to know.</h2><div class="faq">
-<details><summary>Is Tujyane a taxi app?</summary><p>No — it's carpooling. Drivers publish trips they're already making and pick up passengers along their route. Because the cost is shared, a seat costs less than hiring a whole taxi.</p></details>
-<details><summary>When and where does it launch?</summary><p>Pilot in Kigali and Musanze, public launch planned April 2027, then expanding across Rwanda. Join the waitlist and we'll notify you when your city goes live.</p></details>
-<details><summary>How do I pay?</summary><p>By Mobile Money inside the app, at the upfront fare you saw when booking. If a paid trip is cancelled, you receive a 100% refund.</p></details>
-<details><summary>Who can drive?</summary><p>Any verified car owner — petrol, hybrid or electric. You set your route and schedule, approve riders, and earn per seat with a transparent 10% commission. Payouts every two weeks or monthly to Mobile Money.</p></details>
-<details><summary>Is Tujyane Ride a registered company?</summary><p>Yes. Tujyane Ride Ltd is a private company limited by shares, registered with the Rwanda Development Board on 17 May 2026, based in Kigali.</p></details>
-</div></div></section>
+  <!-- HOW IT WORKS -->
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">The route</span>
+        <h2>From tap to destination, in four stops.</h2>
+      </div>
 
-<section id="join" style="padding-top:0"><div class="wrap">
-<p class="kicker">Be first</p><h2>Ready to go together?</h2>
-<p class="lead">Join the waitlist for early access, or apply to earn as a driver.</p>
-<div class="forms">
-<form id="waitlist-form">
-<h3>Rider waitlist</h3><p>We'll email you the moment Tujyane launches in your city.</p>
-<label for="w-name">Full name</label><input id="w-name" required autocomplete="name" placeholder="Your name">
-<label for="w-email">Email</label><input id="w-email" type="email" required autocomplete="email" placeholder="you@example.com">
-<label for="w-city">City</label><select id="w-city"><option>Kigali</option><option>Musanze</option><option>Other</option></select>
-<button class="btn" type="submit">Join the waitlist</button>
-</form>
-<form id="drive-form">
-<h3>Apply to drive</h3><p>Tell us about you and your car. Our team will reach out with onboarding steps.</p>
-<label for="d-name">Full name</label><input id="d-name" required autocomplete="name" placeholder="Your name">
-<label for="d-phone">Phone (Mobile Money)</label><input id="d-phone" type="tel" required autocomplete="tel" placeholder="+250 7XX XXX XXX">
-<label for="d-car">Car model &amp; year</label><input id="d-car" required placeholder="e.g. Toyota Corolla 2019">
-<label for="d-city">City</label><select id="d-city"><option>Kigali</option><option>Musanze</option><option>Other</option></select>
-<button class="btn" type="submit">Apply to drive</button>
-</form>
-</div>
-<p style="text-align:center;color:var(--muted);margin-top:18px;font-size:.9rem">Submitting opens your email app addressed to our team — or write to us directly at <a href="mailto:tujyaneride@gmail.com" style="color:var(--green);font-weight:700">tujyaneride@gmail.com</a> · <a href="tel:+250785033066" style="color:var(--green);font-weight:700">+250 785 033 066</a></p>
-</div></section>
+      <div class="route reveal">
+        <div class="route-line" aria-hidden="true"></div>
+
+        <div class="stop">
+          <div class="stop-marker">1</div>
+          <div class="stop-body">
+            <span class="stop-tag">Find your route</span>
+            <h3>Find a trip going your way</h3>
+            <p>Drivers publish trips they are already making. Find one heading your way and see your upfront fare before you confirm — no surprises.</p>
+          </div>
+        </div>
+
+        <div class="stop">
+          <div class="stop-marker">2</div>
+          <div class="stop-body">
+            <span class="stop-tag">Know your driver</span>
+            <h3>See the driver and the car</h3>
+            <p>Driver and car photos, plate and model help you identify your ride, with a pickup code so the right passenger gets in.</p>
+          </div>
+        </div>
+
+        <div class="stop">
+          <div class="stop-marker">3</div>
+          <div class="stop-body">
+            <span class="stop-tag">On the road</span>
+            <h3>Ride, tracked start to finish</h3>
+            <p>Share your trip with family and watch your route live, from pickup to drop-off.</p>
+          </div>
+        </div>
+
+        <div class="stop">
+          <div class="stop-marker">4</div>
+          <div class="stop-body">
+            <span class="stop-tag">Pay & rate</span>
+            <h3>Pay by Mobile Money, then rate</h3>
+            <p>Pay in the app by Mobile Money. If a paid trip is cancelled, you are refunded 100%. Then rate your trip.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RIDER / DRIVER LANES -->
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="lanes">
+        <div class="lane lane-rider reveal" id="ride">
+          <span class="eyebrow" style="color:var(--amber)">For riders</span>
+          <h3>Get where you're going, on your terms.</h3>
+          <p>Share a ride that is already happening and split the cost — whether it's a daily commute in Kigali or a trip out to Musanze.</p>
+          <ul>
+            <li>Upfront pricing, no haggling</li>
+            <li>Real-time driver tracking</li>
+            <li>Pay by Mobile Money in the app</li>
+            <li>100% refund if a paid trip is cancelled</li>
+          </ul>
+          <a href="#contact" class="btn btn-light">Get notified at launch</a>
+        </div>
+
+        <div class="lane lane-driver reveal" id="drive">
+          <span class="eyebrow" style="color:var(--ink)">For drivers</span>
+          <h3>Earn on trips you're already making.</h3>
+          <p>Publish your route, pick up passengers along the way, and keep more of what you earn.</p>
+          <ul>
+            <li>Any car welcome — not electric-only</li>
+            <li>Transparent 10% commission</li>
+            <li>Payouts every two weeks or monthly</li>
+            <li>Support team based right here in Rwanda</li>
+          </ul>
+          <a href="#contact" class="btn btn-light">Apply to drive</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Why Tujyane Ride</span>
+        <h2>Built on Rwandan roads, for Rwandan riders.</h2>
+      </div>
+      <div class="grid-cards reveal">
+        <div class="card">
+          <div class="icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2L4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6l-8-4z" stroke="white" stroke-width="2" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Safety first</h3>
+          <p>Verified drivers, driver and car photos, a pickup code, live tracking and trip-sharing so someone always knows where you are.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" stroke="white" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Fair, upfront fares</h3>
+          <p>See your price before you book and pay by Mobile Money in the app. Cancelled paid trip? 100% refund.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="white" stroke-width="2"/><path d="M12 7v5l3 3" stroke="white" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Share the cost</h3>
+          <p>One car, one route, several passengers — sharing the ride means each rider pays less than a taxi.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 12h18M3 6h18M3 18h18" stroke="white" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Local support</h3>
+          <p>A Rwanda-based team that speaks your language — Kinyarwanda, French, and English support when you need it.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="13" rx="2" stroke="white" stroke-width="2"/><path d="M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2" stroke="white" stroke-width="2"/></svg>
+          </div>
+          <h3>Built for growth</h3>
+          <p>Registered as Tujyane Ride Ltd with the Rwanda Development Board, built to grow with Rwanda's cities.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M20 21a8 8 0 10-16 0M12 11a4 4 0 100-8 4 4 0 000 8z" stroke="white" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Community-driven</h3>
+          <p>Two-way ratings keep quality high for both riders and drivers, every single trip.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CITIES -->
+  <section id="cities">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Where we go</span>
+        <h2>Pilot in Kigali + Musanze, headed nationwide.</h2>
+        <p>We launch our pilot in Kigali and Musanze in April 2027, then expand across Rwanda's major routes.</p>
+      </div>
+      <div class="cities reveal">
+        <span class="city-pill active"><span class="live-dot"></span> Kigali - HQ</span>
+        <span class="city-pill active"><span class="live-dot"></span> Musanze</span>
+        <span class="city-pill">Huye</span>
+        <span class="city-pill">Rubavu</span>
+        <span class="city-pill">Muhanga</span>
+        <span class="city-pill">Rusizi</span>
+        <span class="city-pill">Nyagatare</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST / COMPANY -->
+  <section class="trust">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" style="color:var(--amber)">The company</span>
+        <h2>Registered and based in Rwanda.</h2>
+        <p>Tujyane Ride Ltd is a private company limited by shares, registered with the Rwanda Development Board (RDB) Office of the Registrar General.</p>
+      </div>
+      <div class="trust-grid reveal">
+        <div class="trust-item">
+          <b>Company name</b>
+          <span>Tujyane Ride Ltd</span>
+        </div>
+        <div class="trust-item">
+          <b>Registration date</b>
+          <span>17 May 2026</span>
+        </div>
+        <div class="trust-item">
+          <b>Category &amp; type</b>
+          <span>Private company limited by shares</span>
+        </div>
+        <div class="trust-item">
+          <b>Registered office</b>
+          <span>Akintwari, Kibagabaga, Kimironko, Gasabo, Kigali, Rwanda</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap" style="max-width:820px;">
+      <div class="section-head reveal">
+        <span class="eyebrow">Questions</span>
+        <h2>Good to know.</h2>
+      </div>
+
+      <div class="reveal">
+        <details class="faq-item" open>
+          <summary class="faq-q">When is Tujyane Ride launching?<span class="plus">+</span></summary>
+          <p class="faq-a">Our pilot launches in Kigali and Musanze in April 2027. Join the waitlist below and we'll notify you the moment the app is live in your city.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">How do I become a driver-partner?<span class="plus">+</span></summary>
+          <p class="faq-a">Any car is welcome — not electric-only. Tap "Apply to drive" and our team will walk you through documentation and onboarding. Commission is a transparent 10%, with payouts every two weeks or monthly.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">What payment methods are supported?<span class="plus">+</span></summary>
+          <p class="faq-a">Riders pay by Mobile Money in the app. If a paid trip is cancelled, the rider is refunded 100%.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Which cities will Tujyane Ride serve?<span class="plus">+</span></summary>
+          <p class="faq-a">Our pilot starts in Kigali and Musanze in April 2027, with plans to expand to Huye, Rubavu, and other major cities across Rwanda.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Is Tujyane Ride a registered company?<span class="plus">+</span></summary>
+          <p class="faq-a">Yes. Tujyane Ride Ltd is registered with the Rwanda Development Board as a private company limited by shares, based in Kigali.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <h2>Ready to go together?</h2>
+        <p>Join the waitlist for early access as a rider, or apply to start earning as a driver-partner.</p>
+        <div class="cta-actions">
+          <a href="mailto:tujyaneride@gmail.com?subject=Rider%20waitlist" class="btn btn-light">Join as a rider</a>
+          <a href="mailto:tujyaneride@gmail.com?subject=Driver%20application" class="btn btn-ghost" style="border-color:white; color:white;">Join as a driver</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
-<footer><div class="wrap">
-<div class="cols">
-<div><b style="font-size:1.2rem">Tujyane Ride</b><p style="opacity:.85">Rwanda's carpooling platform. Share the ride, split the cost — safely, fairly, together.</p></div>
-<div><b>Company</b><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#join">Waitlist</a></div>
-<div><b>Get started</b><a href="#riders">Ride with us</a><a href="#drivers">Drive with us</a></div>
-<div><b>Contact</b><a href="mailto:tujyaneride@gmail.com">tujyaneride@gmail.com</a><a href="tel:+250785033066">+250 785 033 066</a><span style="display:block;padding:4px 0;opacity:.85">Kigali, Rwanda</span></div>
-</div>
-<div class="copy"><span>© 2026 Tujyane Ride Ltd · Registered with RDB, 17 May 2026</span><span>Pilot Kigali + Musanze · Launching April 2027</span></div>
-</div></footer>
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img src="assets/logo.jpeg" alt="Tujyane Ride logo">
+          <span>Tujyane Ride</span>
+        </div>
+        <p style="max-width:32ch;">Carpooling for Rwanda. Share the ride, split the cost — let's go together.</p>
+      </div>
+      <div class="footer-col">
+        <h4>COMPANY</h4>
+        <ul>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#cities">Cities</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>GET STARTED</h4>
+        <ul>
+          <li><a href="#ride">Ride with us</a></li>
+          <li><a href="#drive">Drive with us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>CONTACT</h4>
+        <ul>
+          <li><a href="mailto:tujyaneride@gmail.com">tujyaneride@gmail.com</a></li>
+          <li><a href="tel:+250785033066">+250 785 033 066</a></li>
+          <li><span style="font-size:0.92rem;">Akintwari, Kibagabaga, Kimironko, Gasabo, Kigali</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Tujyane Ride Ltd. Registered with the Rwanda Development Board.</span>
+      <span>Kigali, Rwanda 🇷🇼</span>
+    </div>
+  </div>
+</footer>
 
-<script>
-// Forms compose an email to the team (no backend endpoint yet).
-// TODO(Dev): point these at a form endpoint (e.g. Worker /api/waitlist) when ready.
-function mailto(subject, lines){
-  location.href = 'mailto:tujyaneride@gmail.com?subject=' + encodeURIComponent(subject) +
-    '&body=' + encodeURIComponent(lines.join('\n'));
-}
-document.getElementById('waitlist-form').addEventListener('submit', function(e){
-  e.preventDefault();
-  mailto('Tujyane rider waitlist', [
-    'Name: ' + document.getElementById('w-name').value,
-    'Email: ' + document.getElementById('w-email').value,
-    'City: ' + document.getElementById('w-city').value
-  ]);
-});
-document.getElementById('drive-form').addEventListener('submit', function(e){
-  e.preventDefault();
-  mailto('Tujyane driver application', [
-    'Name: ' + document.getElementById('d-name').value,
-    'Phone: ' + document.getElementById('d-phone').value,
-    'Car: ' + document.getElementById('d-car').value,
-    'City: ' + document.getElementById('d-city').value
-  ]);
-});
-</script>
+<script src="assets/main.js"></script>
 </body>
 </html>

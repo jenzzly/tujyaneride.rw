@@ -8,9 +8,8 @@ and road, TUJYANE wordmark, "LET'S GO TOGETHER".
 - `logo-mark.svg` — simplified scalable mark (ring + TJY + road)
 - `logo-lockup.svg` — mark + TUJYANE + tagline
 - `logo-mark-mono-black.svg` / `logo-mark-mono-white.svg` — one-colour
-- `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` (180)
-- `icon-192.png`, `icon-512.png`, `icon-1024.png` — app/PWA icons
-- `og-image.png` (1200x630) — social sharing
+- `favicon.svg` — scalable favicon (live)
+- PNG set prepared (favicon-32, apple-touch 180, icon 192/512/1024, og-image 1200x630): binary files must be committed from a local checkout — the GitHub connector corrupts binary uploads, so they are staged with the brand pack, not yet in repo. Site references logo.jpeg until they land.
 - Original detailed logo stays at `assets/logo.jpeg`
 
 ## Colours (original palette — do not invent new)
